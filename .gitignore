@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+
+# Local env / secrets
+.env
+*.local
+
+# Runtime data (database + uploaded strip photos)
+server/data/pool.db
+server/data/pool.db-*
+server/data/uploads/*
+!server/data/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
